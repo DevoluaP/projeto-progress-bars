@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Progress Bars</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="page">
+      <h1>Progress Bars</h1>
+      <p class="sub">Various styles of animated progress indicators</p>
+
+      <div class="card">
+        <div class="card-title">Gradient Skill Bars</div>
+        <div class="bar-group">
+          <div class="bar-label-row">
+            <span class="bar-label">
+            <span class="skill-icon">⚡</span>JavaScript</span>
+            <span class="bar-pct" style="color: #7c5cfc">92%</span>
+          </div>
+          <div class="bar-track">
+            <div
+              class="bar-fill grad1"
+              data-width="92%"
+              style="width: 0%"
+            ></div>
+          </div>
+        </div>
+        <div class="bar-group">
+          <div class="bar-label-row">
+            <span class="bar-label">
+            <span class="skill-icon">🎨</span>CSS / Design</span>
+            <span class="bar-pct" style="color: #43e97b">88%</span>
+          </div>
+          <div class="bar-track">
+            <div
+              class="bar-fill grad2"
+              data-width="88%"
+              style="width: 0%"
+            ></div>
+          </div>
+        </div>
+        <div class="bar-group">
+          <div class="bar-label-row">
+            <span class="bar-label">
+            <span class="skill-icon">⚛️</span>React</span>
+            <span class="bar-pct" style="color: #f093fb">80%</span>
+          </div>
+          <div class="bar-track">
+            <div
+              class="bar-fill grad3"
+              data-width="80%"
+              style="width: 0%"
+            ></div>
+          </div>
+        </div>
+        <div class="bar-group">
+          <div class="bar-label-row">
+            <span class="bar-label">
+            <span class="skill-icon">🔷</span>TypeScript</span>
+            <span class="bar-pct" style="color: #4facfe">74%</span>
+          </div>
+          <div class="bar-track">
+            <div
+              class="bar-fill grad4"
+              data-width="74%"
+              style="width: 0%"
+            ></div>
+          </div>
+        </div>
+        <div class="bar-group">
+          <div class="bar-label-row">
+            <span class="bar-label">
+            <span class="skill-icon">🖥️</span>Node.js</span>
+            <span class="bar-pct" style="color: #f97316">66%</span>
+          </div>
+          <div class="bar-track">
+            <div
+              class="bar-fill grad5"
+              data-width="66%"
+              style="width: 0%"
+            ></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card thick">
+        <div class="card-title">Labeled Progress</div>
+        <div class="bar-group">
+          <div class="bar-label-row">
+            <span class="bar-label">Project Alpha</span>
+            <span class="bar-pct" style="color: #7c5cfc">78%</span>
+          </div>
+          <div class="bar-track">
+            <div class="bar-fill grad1" data-width="78%" style="width: 0%">
+              78%
+            </div>
+          </div>
+        </div>
+        <div class="bar-group" style="margin-top: 14px">
+          <div class="bar-label-row">
+            <span class="bar-label">Project Beta</span>
+            <span class="bar-pct" style="color: #43e97b">55%</span>
+          </div>
+          <div class="bar-track">
+            <div class="bar-fill grad2" data-width="55%" style="width: 0%">
+              55%
+            </div>
+          </div>
+        </div>
+        <div class="bar-group" style="margin-top: 14px">
+          <div class="bar-label-row">
+            <span class="bar-label">Project Gamma</span>
+            <span class="bar-pct" style="color: #f97316">33%</span>
+          </div>
+          <div class="bar-track">
+            <div class="bar-fill grad5" data-width="33%" style="width: 0%">
+              33%
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-title">Segmented Progress</div>
+        <div style="margin-bottom: 10px">
+          <div class="bar-label-row">
+            <span class="bar-label">Level 7 / 10</span>
+            <span class="bar-pct" style="color: #7c5cfc">70%</span>
+          </div>
+          <div class="seg-track" id="segTrack"></div>
+        </div>
+        <div style="margin-bottom: 12px; font-size: 13px; color: #aaa">
+          Click segments to toggle
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-title">Circular Progress</div>
+        <div class="circles" id="circles"></div>
+      </div>
+
+      <button class="btn" id="replayBtn">↺ Replay Animations</button>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
